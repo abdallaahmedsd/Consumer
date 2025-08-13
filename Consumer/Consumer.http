@@ -1,0 +1,10 @@
+@Consumer_HostAddress = http://localhost:5234
+
+POST {{Consumer_HostAddress}}/math/sum-multiply
+Accept: application/json
+Content-Type: application/json
+
+{
+  "number1": 5,
+  "number2": 7
+}
